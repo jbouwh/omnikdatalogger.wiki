@@ -1,4 +1,4 @@
-### Wiki index
+### Index
 #### [Installation](/jbouwh/omnikdatalogger/wiki/#installation)
 #### [DSMR integration](/jbouwh/omnikdatalogger/wiki/DSMR-integration)
 #### [Omnik data logger client setup](/jbouwh/omnikdatalogger/wiki/#omnik-data-logger-client-setup)
