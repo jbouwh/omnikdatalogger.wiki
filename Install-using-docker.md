@@ -5,12 +5,21 @@ Use the command `docker pull jbouwh/omnikdatalogger:latest` to pull the latest i
 To build image yourself:
 ```
 git clone https://github.com/jbouwh/omnikdatalogger
-cd omnikdatalogger/docker
+cd omnikdatalogger
 docker build --tag jbouwh/omnikdatalogger:latest .
 ```
 ### Running the image
 
-In the following example assumed is that the config file outside the container is at `/home/pi/.omnik/config.ini` (user pi). In the docker image the user is `omnik` and the default location for the configuration inside the container is at `/config.ini`
+In the following example assumed is that the config file outside the container is at `/home/pi/.omnik/config.yaml` (user pi). In the docker image the user is `omnik` and the default location for the configuration inside the container is at `/config.yaml`
+
+Note that within the container the config files will be in /config by default. You can either map config files individually or map the /config folder (advised).
+
+By default the following parameters applied when the image is executed:
+* --settings /config/config.yaml
+* --config /config/config.ini
+* --persistant_cache_file /config/persistant_cache.json
+
+A valid settings config or config file is mandatory. The persistant_cache_file will be automatically generated if not mapped outside the container.
 
 The -p option is only needed when the localproxy client is used with the tcp_proxy plugin.
 
@@ -18,7 +27,7 @@ Use --device option to give direct access to a DSMR compliant USB monitoring cab
 
 Run image in the background using the following command:
 ```
-docker run -d -v /home/pi/.omnik/config.yaml:/config.yaml -p 10004:10004 --restart unless-stopped --device /dev/ttyUSB0 --name omnikdatalogger jbouwh/omnikdatalogger:latest
+docker run -d -v /home/pi/.omnik/config.yaml:/config/config.yaml -p 10004:10004 --restart unless-stopped --device /dev/ttyUSB0 --name omnikdatalogger jbouwh/omnikdatalogger:latest
 ```
 
 > The use of a config.ini is decrepated, but  you can still use config.ini to setup the container. 
