@@ -20,6 +20,7 @@ By default the following parameters applied when the image is executed:
 * --persistant_cache_file /config/persistant_cache.json
 
 A valid settings config or config file is mandatory. The persistant_cache_file will be automatically generated if not mapped outside the container.
+If you want to customize `data_fields.json` then set the location to  `/config/data_fields.json` using the `persistant_cache_file` setting in your config file. The default location within the container wil be at `/home/omnik/data_fields.json`.
 
 The -p option is only needed when the localproxy client is used with the tcp_proxy plugin.
 
