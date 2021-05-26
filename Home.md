@@ -1,4 +1,5 @@
 ## Introduction
+> A new [Dutch wiki page](https://jbsoft.nl/site/nl/dutch-only/) is available now as well.
 The original version of this is a Python3 based PV data logger with plugin support, is specifically build for the by Pascal Prins Omniksol-5k-TL2 but have been tested with a
 first generation inverter (Omniksol-3K-TL) as well. This datalogger can use data collected at the Solarman infrastructure, also available at [solarmanpv](https://www.solarmanpv.com/portal).
 To fetch data pushed by the inverter I have adapted this project and tried it in combination with my Omniksol-3k-TL. This model datalogger cannot be accessed directly for data collection, so I started using the portal api.
