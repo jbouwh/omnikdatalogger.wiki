@@ -4,9 +4,9 @@ To enable the plugin, additional you need to [configure the `output` key at the 
 
 ### Preparing pvoutput API key
 Create your pvoutput account at (https://pvoutput.org/register.jsp).
-[Enable API access](https://pvoutput.org/help.html#api). Wgen you add your system, you will notice the System Id that was generated. You will need thus id as well.
+[Enable API access](https://pvoutput.org/help.html#api). When adding your system, you will notice a `system_id` that was generated.
 ### Aggregating multiple inverters/plants.
-If you have more than one inverter producing data, you can calculate total energy generation and power over all systems. To enable this config, add your pvoutput System Id at your [plant specific configuration settings section](/jbouwh/omnikdatalogger#plant-specific-settings-in-the-section-plantplant_id-of-appsyaml-or-configini).
+If you have more than one inverter producing data, you can calculate total energy generation and power over all systems. To enable this config, add your pvoutput `system_id` at your [plant specific configuration settings section](/jbouwh/omnikdatalogger#plant-specific-settings-in-the-section-plantplant_id-of-appsyaml-or-configini).
 ### Use of temperature
 Omnik data logger enables you to add temperature to pvoutput. Set key `use_temperature` to `true`. If you are using the localproxy or tcpclient you can use the inverters temperature. Setting the key `use_inverter_temperature` to `true` will enable this feature. When using the `solarmanpv` or `omnikportal` client, you need to configure the `openweather` [configuration section](/jbouwh/omnikdatalogger#openweathermap-settings-in-the-section-openweathermap-of-appsyaml-or-configini).
 ### Publishing voltage
