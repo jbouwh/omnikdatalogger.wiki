@@ -18,14 +18,13 @@ terminals=term1
 For each terminal you add a config section is added like in the example above `[term.{terminalname}]'. Add a key for your plant to enable the calculation of consumption data for your plant.
 
 ### Read out a directly connected adapter
-If Omnik data logger runs at the same device the adapter is connected to, then you use the DSRM device mode. This wil work out of the box if your adapter was recognized as /dev/ttyUSB0. To configure another usb device configure it like:
+If Omnik data logger runs at the same device the adapter is connected to, then you use the DSRM device mode. This will work out of the box if your adapter was recognized as /dev/ttyUSB0. To configure another usb device configure it like:
 ```ini
 [term]
 terminals=term1
 
 [term.term1]
 device=/dev/ttyUSB1
-plant_id=123
 ````
 ### Read out a remote connected adapter
 Using the tcp mode it is possible to readout a remote connected P1 adapter.
@@ -38,7 +37,6 @@ terminals=term1
 mode=tcp
 host=192.168.1.10
 port=3333
-plant_id=123
 ````
 
 To create a remote connectable P1 adapter you could use `ser2net`.
