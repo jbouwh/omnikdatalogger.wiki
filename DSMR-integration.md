@@ -13,7 +13,7 @@ Let state you have only one smart meter to connect, your config could be:
 terminals=term1
 
 [term.term1]
-plant_id=123
+# further configuration
 ````
 For each terminal you add a config section is added like in the example above `[term.{terminalname}]'. Add a key for your plant to enable the calculation of consumption data for your plant.
 
