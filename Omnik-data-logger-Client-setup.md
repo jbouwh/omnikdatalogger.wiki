@@ -38,6 +38,4 @@ Each id should correspond with the **plant_id** stored at witch your logger data
 > See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#plant-specific-settings-under-plant_id-in-appsyaml-or-plant_id-configini-configuration-options)
 
 # `solarmanpv` client setup
-Add the [`client` key the section **plugins** and set its value to **solarmanpv**](https://github.com/jbouwh/omnikdatalogger#solarmanpv-client-settings-in-the-section-clientsolarmanpv-of-appsyaml-or-configini). Unfortunately the plant_id can not determined by the API, so it needs to be configured by hand. That is why this section must have a key **plant_id_list** containing a list of the plants that are to be processed.
-
 For this client `username` and `password` are critical keys that must be configured.
