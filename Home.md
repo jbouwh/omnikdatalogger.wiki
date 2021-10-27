@@ -62,12 +62,12 @@ Choose one of the following method's:
 
 ***
 
-# [Omnik data logger client setup](Omnik-data-logger-Client-setup)
-## Configure [`localproxy` client](Omnik-data-logger-Client-setup#Configure-Local-proxy-client)
+# [Omnik data logger client setup](/jbouwh/omnikdatalogger/wiki/Omnik-data-logger-Client-setup)
+## Configure [`localproxy` client](/jbouwh/omnikdatalogger/wiki/Omnik-data-logger-Client-setup#Configure-Local-proxy-client)
 > Explained is to inverter traffic can be intercepted to be processed as a trigger.
-## Configure the [`TCPclient` client](Omnik-data-logger-Client-setup#Configure-the-TCPclient-client)
+## Configure the [`TCPclient` client](/jbouwh/omnikdatalogger/wiki/Omnik-data-logger-Client-setup#Configure-the-TCPclient-client)
 > Explained is how to setup direct polling (if your inverter supports it)
-## Configure the [`SolarmanPV` client](Omnik-data-logger-Client-setup#Configure-the-SolarmanPV-client)
+## Configure the [`SolarmanPV` client](/jbouwh/omnikdatalogger/wiki/Omnik-data-logger-Client-setup#Configure-the-SolarmanPV-client)
 > Explained is how to setup polling the using SolarmanPV API
 
 ***
