@@ -51,23 +51,23 @@ Choose one of the following method's:
 
 ***
 
-# [Select a _client_ for data collection](Select-a-client-for-data-collection)
-> Read about the different client catagories and choose the client that fits best.
-## Choose [Local proxy client](Select-a-client-for-data-collection#localproxy-client)
+# [Select a _client_ for data collection](./Select-a-client-for-data-collection)
+> Read about the different client categories and choose the client that fits best.
+## Choose [Local proxy client](./Select-a-client-for-data-collection#localproxy-client)
 > This client is triggered (pushed) when the inverter logs it's data to the Omnik cloud servers.
-## Choose [TCPclient as client](Select-a-client-for-data-collection#tcpclient-client)
+## Choose [TCPclient as client](./Select-a-client-for-data-collection#tcpclient-client)
 > This client polls the inverter directly at a fixed interval. Use this client if your inverter can support this.
-## Choose [Solarman PV](Select-a-client-for-data-collection#solarmanpv-client)
+## Choose [Solarman PV](./Select-a-client-for-data-collection#solarmanpv-client)
 > These clients get the data indirectly from the cloud services using your Solarman portal using your Omnik username and password. 
 
 ***
 
-# [Omnik data logger client setup](/jbouwh/omnikdatalogger/wiki/Omnik-data-logger-Client-setup)
-## Configure [`localproxy` client](/jbouwh/omnikdatalogger/wiki/Omnik-data-logger-Client-setup#Configure-Local-proxy-client)
+# [Omnik data logger client setup](./Omnik-data-logger-Client-setup)
+## Configure [`localproxy` client](./Omnik-data-logger-Client-setup#Configure-Local-proxy-client)
 > Explained is to inverter traffic can be intercepted to be processed as a trigger.
-## Configure the [`TCPclient` client](/jbouwh/omnikdatalogger/wiki/Omnik-data-logger-Client-setup#Configure-the-TCPclient-client)
+## Configure the [`TCPclient` client](./Omnik-data-logger-Client-setup#Configure-the-TCPclient-client)
 > Explained is how to setup direct polling (if your inverter supports it)
-## Configure the [`SolarmanPV` client](/jbouwh/omnikdatalogger/wiki/Omnik-data-logger-Client-setup#Configure-the-SolarmanPV-client)
+## Configure the [`SolarmanPV` client](./Omnik-data-logger-Client-setup#Configure-the-SolarmanPV-client)
 > Explained is how to setup polling the using SolarmanPV API
 
 ***
