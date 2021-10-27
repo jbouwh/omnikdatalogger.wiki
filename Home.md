@@ -1,8 +1,8 @@
 ## Introduction
 > A new [Dutch wiki page](https://jbsoft.nl/site/nl/dutch-only/) is available now as well.
 The original version of this is a Python3 based PV data logger with plugin support, is specifically build for the by Pascal Prins Omniksol-5k-TL2 but have been tested with a
-first generation inverter (Omniksol-3K-TL) as well. This datalogger can use data collected at the Solarman infrastructure, also available at [solarmanpv](https://www.solarmanpv.com/portal).
-To fetch data pushed by the inverter I have adapted this project and tried it in combination with my Omniksol-3k-TL. This model datalogger cannot be accessed directly for data collection, so I started using the portal api.
+first generation inverter (Omniksol-3K-TL) as well. This datalogger can use data collected at the Solarman infrastructure, also available at [solarmanpv](https://home.solarmanpv.com).
+To fetch data pushed by the inverter I have adapted this project and tried it in combination with my Omniksol-3k-TL. This model datalogger cannot be accessed directly for data collection, so I started using the portal api, which has been renewed recently.
 Support has been added for MQTT and the integration with Home Assistent using the AppDaemon addon.
 Now the new version it also makes possible to process intercepted logger messages and integrate the processing with Home Assistant (`localproxy` client). Polling the inverter directly is also possible
 using the tcpclient, thanks to Han Lubach this method is working now as expected.
@@ -14,10 +14,9 @@ and calculates energy consumption against the solar data for the integration on 
 
 ## How can I use Omnik Data Logger
 You can find severals apps for reading out Omnik solar inverters directly. But many inverters are older and cannot be read out directly in an easy way. If your solar system was connected to (https://www.omnikportal.com) then you can now integrate easy with Home Assistant and pvoutput.org.
-Since the omnikportal is down now, you can still access an alternative portal at [SolarMAN](https://www.solarmanpv.com/portal) where you can login with your existing account and all of your data is being preserved. This service is announced to be free till the end of 2021.
+Since the omnikportal is down now, you can still access an alternative portal at [SolarMAN](https://home.solarmanpv.com) where you can login with your existing account and all of your data is being preserved. This service is announced to be free till the end of 2021.
 But as the introduction already indicated, you can also intercept now  the data traffic of your Omnik Wi-Fi module (and optional still forward the logging for the Solarmanpv portal). 
 The code has a pluggable client module and two new modules (`localproxy` and `tcpclient`) have been developed.
-The client modules `solarmanpv` now has been expanded with two new modules (`localproxy` and `tcpclient`).
 Make sure to update your configuration and configure the `client` key at the `[plugins]` section. The new module `localproxy` supports local captured logging. Access is not required, but you need accces to your router to add a static route to reroute the loggers traffic.
 This module disables logging to `solarmanpv` and captures the data in your local network by simulating the backend.
 
