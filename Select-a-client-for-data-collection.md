@@ -18,7 +18,7 @@ To use the `tcpclient` client set this as `client` plugin in the section `[plugi
 The plant id section in the configuration is used by Omnik data logger to store inverter serial number, logger serial number, ip address (and pvoutput system_id). Use the plant id from omnik portal or choose one you self and create the section. Make a section for each logger.
 In the section `tcpclient` configure the key `plant_id_list` with a list of all plant id's. The `tcpclient` will poll the configured plants and only accept data from inverters if the serial number matches the one that is configured for the inverter that is polled.
 
-Example for config.yaml:
+Example for config.yaml with `tcpclient` setup:
 ```yaml
 # The instance name is omnik_datalogger, this can be changed. Multiple instances are supported.
 omnik_datalogger:
