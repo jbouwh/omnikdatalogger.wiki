@@ -18,19 +18,32 @@ To use the `tcpclient` client set this as `client` plugin in the section `[plugi
 The plant id section in the configuration is used by Omnik data logger to store inverter serial number, logger serial number, ip address (and pvoutput system_id). Use the plant id from omnik portal or choose one you self and create the section. Make a section for each logger.
 In the section `tcpclient` configure the key `plant_id_list` with a list of all plant id's. The `tcpclient` will poll the configured plants and only accept data from inverters if the serial number matches the one that is configured for the inverter that is polled.
 
-Example for config.ini:
-```ini
-[plugins]
-client = tcpclient
-[tcpclient]
-plant_id_list = 123
-[123]
-inverter_address = 192.168.1.1
-logger_sn = 123456789
-inverter_port = 8899
-inverter_sn = NLxxxxxxxxxxxxxx
-# Override sys_id for pvoutput.org
-sys_id = <YOUR SYSTEM ID>
+Example for config.yaml:
+```yaml
+# The instance name is omnik_datalogger, this can be changed. Multiple instances are supported.
+omnik_datalogger:
+# General options
+  module: omniklogger
+  class: HA_OmnikDataLogger
+  city: Amsterdam
+  interval: 360
+
+# Plugin section
+  plugins:
+    client: tcpclient
+
+  client.tcpclient:
+    plant_id_list:
+      - '123'
+
+# Section for your inverters specific settings
+  plant.123:
+    inverter_address: 192.168.1.1
+    logger_sn: 123456789
+    inverter_port: 8899
+    inverter_sn: NLxxxxxxxxxxxxxx
+    sys_id: <YOUR SYSTEM ID>
+    http_only: false
 ```
 The `logger_sn` will be used to make the request to `inverter_address`. The `inverter_sn` will be checked against the serial number of the inverter.
 
