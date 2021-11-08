@@ -27,15 +27,15 @@ Add a new section **mqtt_proxy** to your config and configure the required keys 
 
 ### Config `hassapi` plugin
 The **hassapi** plugin requires the same interception setup as **mqtt_proxy**. It asumes MQTT is set up with Home Assistant and Omnik data logger is installed with AppDaemon. The Home Assitant API of AppDaemon (hassapi) exposes the datasensor that has been generated through the MQTT auto discovery. You only need to define the key **logger_entity** key at the section **hassapi**. The default value for this key is _binary_sensor.datalogger_. Check your Home Assistent entities to check if the entity is correct.
-> See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#hassapi-plugin-for-the-localproxy-client-in-the-section-clientlocalproxyhassapi-of-appsyaml-or-configini)
+> See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#hassapi-plugin-for-the-localproxy-client-in-the-section-clientlocalproxyhassapi-of-appsyaml-or-configyaml)
  
 # `tcpclient` client setup
-Add the [`client` key the section **plugins** and set its value to **tcpclient**](https://github.com/jbouwh/omnikdatalogger#tcpclient-client-settings-in-the-section-clienttcpclient-of-appsyaml-or-configini).
+Add the [`client` key the section **plugins** and set its value to **tcpclient**](https://github.com/jbouwh/omnikdatalogger#tcpclient-client-settings-in-the-section-clienttcpclient-of-appsyaml-or-configyaml).
 This section should have a key **plant_id_list** containing a list of the plants that are to be processed.
 Like the **omnikportal** and **solarmanpv** client the **tcpclient** uses a timer for polling your inverter. Add the section `tcpclient` to your configuration. This section should have a key **plant_id_list** containing a list of the plants that are to be processed. The client needs the Wi-Fi datalogger serial number (**logger_sn**) to be able to create a request to your inverter. The key **inverter_address** is the local IP-address of your inverter. Visit https://www.omnikportal.nl and login. Go to **settings** and click on the **device** tab. You will find your inverters there along with the serial number of your Wi-Fi datalogger and the serial number of your inverter.
 
 Each id should correspond with the **plant_id** stored at witch your logger data is stored at omnik portal. To find the plant_id, login to the omnik portal and find the pid in the URL.
-> See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#plant-specific-settings-under-plant_id-in-appsyaml-or-plant_id-configini-configuration-options)
+> See for more details the [README.md](https://github.com/jbouwh/omnikdatalogger#plant-specific-settings-under-plant_id-in-appsyaml-or-plant_id-configyaml-configuration-options)
 
 # `solarmanpv` client setup
 For this client `username` and `password` are critical keys that must be configured.
