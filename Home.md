@@ -81,6 +81,9 @@ Follow the link to find out how to configure this.
 ## [Configure InfluxDB output plugin](Configure-influxdb-output-plugin)
 > This output plugin enables direct logging to and InfluxDB database. If you are integrating Omnik data logger with Home Assistant you can also use the [InfluxDB integration of Home Assistent](https://www.home-assistant.io/integrations/influxdb/) as an alternative.
 
+## [Configure CSVoutput output plugin](Configure-csvoutput-output-plugin)
+> This output plugin enables direct logging to and a CSV file.
+
 ***
 
 # [Customize publishing output](Customize-publishing-output)
