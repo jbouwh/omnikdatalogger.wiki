@@ -7,7 +7,7 @@ The Omnik data logger proxy script can help to intercept the data. To enable fur
 Through MQTT entities are grouped by devices that show up in Home Assistant through MQTT auto discovery. The name, model and brand of these devices can be be customized. Further it is possible to configure what attributes are set for the published entities. These attributes also are applied when publishing to InfluxDB. See for more information the section [Device attribute settings](/jbouwh/omnikdatalogger#device-attribute-settings-and-relation-with-data_fieldsjson) in the README.md. The section explains how asset classes are defined en how they have have a relation with `data_fields.json`.
 
 ## Customizing `data_fields.json`
-If you want to customize icon or unit, the MQTT value template or you want to edit the `tags` or `measurement` you can do this in `data_fields.json.
+If you want to customize icon or unit, the MQTT value template or you want to edit the `tags` or `measurement` you can do this in `data_fields.json`.
 When entities are removed from `data_fields.json`, they will no longer appear in the output. This does not effect the `pvoutput` output plugin.
 When you are planning to customize `data_fields.json`, I strongly advise to make a copy and place this somewhere safe in a configuration folder.
 **Since `data_fields.json` is part of the software, it will be updated and overwritten when you update the software!**
