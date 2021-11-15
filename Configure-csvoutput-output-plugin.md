@@ -11,4 +11,4 @@ Integrating DSMR adds the following data fields:
 - `power_consumption`
 - `last_update_calc` (timestamp)
 
-To be able to integrate with DSMR requires that the client data is very recent and not delayed.
+> To be able to integrate with DSMR requires that the client data is very recent and not delayed.
