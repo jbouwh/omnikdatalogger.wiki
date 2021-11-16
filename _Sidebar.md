@@ -11,6 +11,12 @@
 #### [Omnik data logger client setup](/jbouwh/omnikdatalogger/wiki/Select-a-client-for-data-collection)
 - [Polling clients](/jbouwh/omnikdatalogger/wiki/Select-a-client-for-data-collection#polling-clients)
 - [Process pushed data](/jbouwh/omnikdatalogger/wiki/Select-a-client-for-data-collection#processing-pushed-logging-data)
-#### [Configure Omnik data logger output plugins](/jbouwh/omnikdatalogger/wiki/#configure-omnik-data-logger-output-plugins)
+#### Configure Omnik data logger output plugins
+- [Configure-pvoutput-output-plugin](/jbouwh/omnikdatalogger/wiki/Configure-pvoutput-output-plugin)
+- [Configure-MQTT-output-plugin](/jbouwh/omnikdatalogger/wiki/Configure-MQTT-output-plugin)
+- [Configure-influxdb-output-plugin](/jbouwh/omnikdatalogger/wiki/Configure-influxdb-output-plugin)
+- [Configure-csvoutput-output-plugin](/jbouwh/omnikdatalogger/wiki/Configure-csvoutput-output-plugin)
+
+
 #### [Customize publishing output](/jbouwh/omnikdatalogger/wiki/Customize-publishing-output)
 #### [Developers](/jbouwh/omnikdatalogger/wiki/Help-for-developers)
