@@ -1,6 +1,6 @@
 ### Index
 #### [Home](/jbouwh/omnikdatalogger/wiki)
-#### [Installation]((/jbouwh/omnikdatalogger/wiki#installation)
+#### [Installation](/jbouwh/omnikdatalogger/wiki#installation)
 #### [DSMR integration](/jbouwh/omnikdatalogger/wiki/DSMR-integration)
 #### [Omnik data logger client setup](/jbouwh/omnikdatalogger/wiki/Select-a-client-for-data-collection)
 - [Polling clients](/jbouwh/omnikdatalogger/wiki/Select-a-client-for-data-collection#polling-clients)
