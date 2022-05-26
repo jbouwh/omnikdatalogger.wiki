@@ -53,7 +53,7 @@ The `logger_sn` will be used to make the request to `inverter_address`. The `inv
 
 ### `solarmanpv` client
 To use the `solarmanpv` client set this as `client` plugin in the section `[plugins]`
-The `solarmanpv` client needs a username and password, these are the same you used at omnikportal.com in the past. Disadvantage is that this API is not secure since the data is not encrypted and the password is send as MD5 hash, which is not secure. Additional you will need to configure the plant Id's that are accessible with your account. The API documentation is not available. No service was discovered to get the plant id. You can find the plant id easily by visiting https://home.solarmanpv.com using your old omnik account. After logging in at https://home.solarmanpv.com the `plant_id` cannot be determined, it will appear in the logging automatically, no need to configure that anymore.
+The `solarmanpv` client needs a username and password, register an account at https://home.solarmanpv.com/login and add your inverter(s).
 
 ### [Continue configuring the `solarmanpv` client](Omnik-data-logger-Client-setup#solarmanpv-client-setup)
 
